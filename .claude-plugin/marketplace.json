@@ -1,0 +1,15 @@
+{
+  "name": "couzic",
+  "owner": { "name": "Mikael Couzic", "email": "mikaelcouzic@gmail.com" },
+  "plugins": [
+    {
+      "name": "verdux",
+      "description": "React-focused skills for the verdux state-management library",
+      "source": {
+        "source": "git-subdir",
+        "url": "couzic/verdux",
+        "path": "claude-code-plugin"
+      }
+    }
+  ]
+}
